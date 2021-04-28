@@ -122,7 +122,6 @@ Limitation :  Db2sqlservermigration will scan db2 *.sql file only
 
 Below Db2sqlservermigration file extension is for code reference and modernization support only.
 
-Sql
 # Versions
 
 ## Version 1.1.0 Release Notes
