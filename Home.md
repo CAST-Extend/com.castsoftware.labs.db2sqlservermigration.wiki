@@ -7,7 +7,7 @@ The extension is published under GNU LGPL v3 open source license
 # Introduction
 This extension adds support for **Db2** .sql file.
 It manages the following aspects:
-* Create property for the code line to address the modified specification of DB2 to SQL Server 
+* Create property for the code line to address the modified specification of Db2 to SQL Server 
 * Application reference pattern  ***.sql**  file
 * Reference pattern  pre-defined in  xml config  file of the extension. 
   Define the following in config SQL
