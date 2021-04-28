@@ -99,12 +99,16 @@ None
 ![](https://github.com/CAST-Extend/com.castsoftware.labs.db2sqlservermigration/blob/master/fetchCapture.PNG)
 
 ## List of quality rules 
-*  Converting SQL language elements from Db2 to SQL Server need refactoring.
+*  Identify SQL language elements from Db2 to SQL Server need refactoring.
 *  Data type mapping from Db2 to SQL Server.
-*  Converting Db2 Built-in SQL functions to SQL Server.
-*  Converting SQL SELECT statement from Db2 to SQL Server.
-*  Converting CREATE DATABASE statement from Db2 to SQL Server.
-*  Converting CREATE TABLE statement Db2  to SQL Server.
+*  Identify Db2 Built-in SQL functions to SQL Server.
+*  Identify SQL SELECT statement from Db2 to SQL Server.
+*  Identify CREATE DATABASE statement from Db2 to SQL Server.
+*  Identify CREATE TABLE statement Db2  to SQL Server.
+*  Identify CREATE INDEX statement Db2  to SQL Server.
+*  Identify stored procedures from IBM Db2 to SQL Server.
+*  Identify user-defined functions from Db2 to SQL Server.
+
 
 
 # Known issues
