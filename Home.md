@@ -44,8 +44,7 @@ This extension is compatible with following versions :
 
 |  version   | Supported | Comment |
 | -----------------------------|:---------:|:--------|
-| IBM DB2 for LUW, OS/400 and z/OS 11.x, 10.x, 9.x, 8.x and 7.x
-  |   ![Supported](https://github.com/CAST-Extend/com.castsoftware.uc.peoplesoft.security/blob/master/check.png)  |   |
+| IBM DB2 for LUW, OS/400 and z/OS 11.x, 10.x, 9.x, 8.x and 7.x  |   ![Supported](https://github.com/CAST-Extend/com.castsoftware.uc.peoplesoft.security/blob/master/check.png)  |   |
 | Microsoft SQL Server 2019, 2017, 2016, 2014, 2012 and 2008       |   ![Supported](https://github.com/CAST-Extend/com.castsoftware.uc.peoplesoft.security/blob/master/check.png)  |   |
 
 # CAST AIP compatibility
