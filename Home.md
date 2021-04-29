@@ -124,6 +124,6 @@ Below Db2sqlservermigration file extension is for code reference and modernizati
 
 # Versions
 
-## Version 3.0.0 Release Notes
+## Version 2.1.0 Release Notes
 *  First public version
 
