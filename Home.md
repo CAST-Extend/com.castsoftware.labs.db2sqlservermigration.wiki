@@ -5,15 +5,28 @@ Welcome to the com.castsoftware.labs.db2sqlservermigration wiki!
 The extension is published under GNU LGPL v3 open source license
 
 # Introduction
-This extension adds support for **Db2** .sql file.
+# Introduction
+This extension adds support for **DB2** .sql , *.java , *.properties file.
 It manages the following aspects:
-* Create property for the code line to address the modified specification of Db2 to SQL Server 
-* Application reference pattern  ***.sql**  file
-* Reference pattern  pre-defined in  xml config  file of the extension. 
-  Define the following in config SQL
-	* RegexPattern (Default)
-        * propertyname (pre-defined in the extension) 
-        * Rulename(pre-defined in the extension) 
+* Create property for the code line to address the modified specification of DB2 to SQL Server 
+* Application reference pattern  ***.sql** ,***.cs*****.java** , ***.properties** files
+* Reference pattern  pre-defined in  xml config  file  of the extension. 
+
+Support for Db2 ..**.sql files
+Reference pattern pre-defined in  XML config file Search tag of the extension. 
+
+Support for ..**.cs files
+Reference pattern pre-defined in  XML config file csharpfileSearch tag of the extension. 
+
+Support for ..**.java files
+Reference pattern pre-defined in  XML config file javafileSearch tag of the extension. 
+ 
+Support for ..**.properties files
+Reference pattern pre-defined in xml config file propertiesfileSearch tag of the extension. 
+  > Define the following in config 
+* 	RegexPattern (Default)
+* 	propertyname (pre-defined in the extension) 
+* 	Rulename(pre-defined in the extension) 
 
 It manages the following aspects:
 * Create property for following DB2 Ref in sql code to help SQL Server code specification:
@@ -126,4 +139,7 @@ Below Db2sqlservermigration file extension is for code reference and modernizati
 
 ## Version 2.1.0 Release Notes
 *  First public version
+
+## Version 2.5.0 Release Notes
+*  Added support for cs, java & properties file. (Note: Append tags to parsedefine.xml as per the search key)
 
