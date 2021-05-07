@@ -141,5 +141,5 @@ Below Db2sqlservermigration file extension is for code reference and modernizati
 *  First public version
 
 ## Version 2.5.0 Release Notes
-*  Added support for cs, java & properties file. (Note: Append tags to parsedefine.xml as per the search key)
+*  Added support for cs, java & properties file. (Note: Append tags & search keys  to parsedefine.xml on target file extension)
 
