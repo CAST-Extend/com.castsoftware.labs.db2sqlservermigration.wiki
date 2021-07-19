@@ -69,9 +69,10 @@ It relies on Extension SDK API, and comes with its own AIP upgrade (backward com
 
 This extension is compatible with the following DBMS servers (hosting the Analysis Service):
 
-| CAST AIP release       | CSS2 & CSS3 | Oracle | Microsoft |
+| CAST AIP release       | CSS3 | CSS4 | PG on Linux|
 | -----------------------|:----:|:------:|:--------: |
-| All supported releases |   ![Supported](https://github.com/CAST-Extend/com.castsoftware.uc.peoplesoft.security/blob/master/check.png)  |    ![Not Supported](https://github.com/CAST-Extend/com.castsoftware.uc.peoplesoft.security/blob/master/error.png)   |    ![Not Supported](https://github.com/CAST-Extend/com.castsoftware.uc.peoplesoft.security/blob/master/error.png)    | 
+| All supported releases |   ![Supported](https://github.com/CAST-Extend/resourceALT/blob/master/check.png)  |    ![Supported](https://github.com/CAST-Extend/resourceALT/blob/master/check.png)   |    ![Supported](https://github.com/CAST-Extend/resourceALT/blob/master/check.png)    | 
+
 
 # Configuration instructions
 
